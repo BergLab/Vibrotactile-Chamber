@@ -115,6 +115,13 @@ HelperFunctions/                  preprocessing and the six analyses
 automatically when the script is run (see Usage for section-by-section
 execution).
 
+## Components
+The vibrotactile stimulation chamber is built from the components below.
+- **Tectonic Elements TEBM65C20F-8** balanced-mode radiator — [spec sheet](https://www.parts-express.com/pedocs/specs/297-2156--tectonic-tebm65c20f-8-spec-sheet.pdf)
+- **Arduino UNO R4 WiFi** — https://docs.arduino.cc/hardware/uno-r4-wifi/
+- **Arduino Portenta C33** — https://docs.arduino.cc/hardware/portenta-c33/
+- **Analog Devices ADXL357** accelerometer — https://www.analog.com/en/products/adxl357.html
+
 ## Authors
 
 R. J. F. Sørensen, M. C. D. Larsen
